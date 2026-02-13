@@ -1,0 +1,17 @@
+/home/user/transport/FleetFlow.Data/bin/Debug/net9.0/FleetFlow.Data.deps.json
+/home/user/transport/FleetFlow.Data/bin/Debug/net9.0/FleetFlow.Data.runtimeconfig.json
+/home/user/transport/FleetFlow.Data/bin/Debug/net9.0/FleetFlow.Data.dll
+/home/user/transport/FleetFlow.Data/bin/Debug/net9.0/FleetFlow.Data.pdb
+/home/user/transport/FleetFlow.Data/bin/Debug/net9.0/FleetFlow.Core.dll
+/home/user/transport/FleetFlow.Data/bin/Debug/net9.0/FleetFlow.Core.pdb
+/home/user/transport/FleetFlow.Data/obj/Debug/net9.0/FleetFlow.Data.csproj.AssemblyReference.cache
+/home/user/transport/FleetFlow.Data/obj/Debug/net9.0/FleetFlow.Data.GeneratedMSBuildEditorConfig.editorconfig
+/home/user/transport/FleetFlow.Data/obj/Debug/net9.0/FleetFlow.Data.AssemblyInfoInputs.cache
+/home/user/transport/FleetFlow.Data/obj/Debug/net9.0/FleetFlow.Data.AssemblyInfo.cs
+/home/user/transport/FleetFlow.Data/obj/Debug/net9.0/FleetFlow.Data.csproj.CoreCompileInputs.cache
+/home/user/transport/FleetFlow.Data/obj/Debug/net9.0/FleetFlo.8623DCEA.Up2Date
+/home/user/transport/FleetFlow.Data/obj/Debug/net9.0/FleetFlow.Data.dll
+/home/user/transport/FleetFlow.Data/obj/Debug/net9.0/refint/FleetFlow.Data.dll
+/home/user/transport/FleetFlow.Data/obj/Debug/net9.0/FleetFlow.Data.pdb
+/home/user/transport/FleetFlow.Data/obj/Debug/net9.0/FleetFlow.Data.genruntimeconfig.cache
+/home/user/transport/FleetFlow.Data/obj/Debug/net9.0/ref/FleetFlow.Data.dll

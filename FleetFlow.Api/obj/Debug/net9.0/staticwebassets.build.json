@@ -1,0 +1,362 @@
+{
+  "Version": 1,
+  "Hash": "bU+Kf903/E2lNuqib8+gdFvzuKc2PDG4FXn+3l/m37g=",
+  "Source": "FleetFlow.Api",
+  "BasePath": "_content/FleetFlow.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "FleetFlow.Api/wwwroot",
+      "Source": "FleetFlow.Api",
+      "ContentRoot": "/home/user/transport/FleetFlow.Api/wwwroot/",
+      "BasePath": "_content/FleetFlow.Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/home/user/transport/FleetFlow.Api/obj/Debug/net9.0/compressed/0ahtjrqpze-120m44a3fr.gz",
+      "SourceId": "FleetFlow.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/user/transport/FleetFlow.Api/obj/Debug/net9.0/compressed/",
+      "BasePath": "_content/FleetFlow.Api",
+      "RelativePath": "index#[.{fingerprint=120m44a3fr}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "/home/user/transport/FleetFlow.Api/wwwroot/index.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "d3mezy4o7t",
+      "Integrity": "p409QQvRTnSmfxmlCgvykMPnnwdFE34znHA7wP0YFp4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "/home/user/transport/FleetFlow.Api/wwwroot/index.html"
+    },
+    {
+      "Identity": "/home/user/transport/FleetFlow.Api/wwwroot/index.html",
+      "SourceId": "FleetFlow.Api",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/user/transport/FleetFlow.Api/wwwroot/",
+      "BasePath": "_content/FleetFlow.Api",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "120m44a3fr",
+      "Integrity": "N+IyjW2NaDiBQDA3OR7GiNsMwZ6NVvKmha+LWSDnDK4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/index.html"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "index.120m44a3fr.html",
+      "AssetFile": "/home/user/transport/FleetFlow.Api/obj/Debug/net9.0/compressed/0ahtjrqpze-120m44a3fr.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001858736059"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "537"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"p409QQvRTnSmfxmlCgvykMPnnwdFE34znHA7wP0YFp4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 12 Feb 2026 13:39:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"N+IyjW2NaDiBQDA3OR7GiNsMwZ6NVvKmha+LWSDnDK4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "120m44a3fr"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-N+IyjW2NaDiBQDA3OR7GiNsMwZ6NVvKmha+LWSDnDK4="
+        }
+      ]
+    },
+    {
+      "Route": "index.120m44a3fr.html",
+      "AssetFile": "/home/user/transport/FleetFlow.Api/wwwroot/index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "937"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"N+IyjW2NaDiBQDA3OR7GiNsMwZ6NVvKmha+LWSDnDK4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 12 Feb 2026 13:39:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "120m44a3fr"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-N+IyjW2NaDiBQDA3OR7GiNsMwZ6NVvKmha+LWSDnDK4="
+        }
+      ]
+    },
+    {
+      "Route": "index.120m44a3fr.html.gz",
+      "AssetFile": "/home/user/transport/FleetFlow.Api/obj/Debug/net9.0/compressed/0ahtjrqpze-120m44a3fr.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "537"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"p409QQvRTnSmfxmlCgvykMPnnwdFE34znHA7wP0YFp4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 12 Feb 2026 13:39:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "120m44a3fr"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-p409QQvRTnSmfxmlCgvykMPnnwdFE34znHA7wP0YFp4="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "/home/user/transport/FleetFlow.Api/obj/Debug/net9.0/compressed/0ahtjrqpze-120m44a3fr.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.001858736059"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "537"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"p409QQvRTnSmfxmlCgvykMPnnwdFE34znHA7wP0YFp4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 12 Feb 2026 13:39:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"N+IyjW2NaDiBQDA3OR7GiNsMwZ6NVvKmha+LWSDnDK4=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-N+IyjW2NaDiBQDA3OR7GiNsMwZ6NVvKmha+LWSDnDK4="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "/home/user/transport/FleetFlow.Api/wwwroot/index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "937"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"N+IyjW2NaDiBQDA3OR7GiNsMwZ6NVvKmha+LWSDnDK4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 12 Feb 2026 13:39:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-N+IyjW2NaDiBQDA3OR7GiNsMwZ6NVvKmha+LWSDnDK4="
+        }
+      ]
+    },
+    {
+      "Route": "index.html.gz",
+      "AssetFile": "/home/user/transport/FleetFlow.Api/obj/Debug/net9.0/compressed/0ahtjrqpze-120m44a3fr.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "537"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"p409QQvRTnSmfxmlCgvykMPnnwdFE34znHA7wP0YFp4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Thu, 12 Feb 2026 13:39:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-p409QQvRTnSmfxmlCgvykMPnnwdFE34znHA7wP0YFp4="
+        }
+      ]
+    }
+  ]
+}

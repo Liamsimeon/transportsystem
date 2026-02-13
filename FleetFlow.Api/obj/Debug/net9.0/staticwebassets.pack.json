@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "/home/user/transport/FleetFlow.Api/wwwroot/index.html",
+      "PackagePath": "staticwebassets/index.html"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.FleetFlow.Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.FleetFlow.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.build.FleetFlow.Api.props",
+      "PackagePath": "build\\FleetFlow.Api.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.FleetFlow.Api.props",
+      "PackagePath": "buildMultiTargeting\\FleetFlow.Api.props"
+    },
+    {
+      "Id": "obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.FleetFlow.Api.props",
+      "PackagePath": "buildTransitive\\FleetFlow.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

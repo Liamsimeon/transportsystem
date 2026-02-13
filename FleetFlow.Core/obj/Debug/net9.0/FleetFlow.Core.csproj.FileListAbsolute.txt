@@ -1,0 +1,11 @@
+/home/user/transport/FleetFlow.Core/bin/Debug/net9.0/FleetFlow.Core.deps.json
+/home/user/transport/FleetFlow.Core/bin/Debug/net9.0/FleetFlow.Core.dll
+/home/user/transport/FleetFlow.Core/bin/Debug/net9.0/FleetFlow.Core.pdb
+/home/user/transport/FleetFlow.Core/obj/Debug/net9.0/FleetFlow.Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/user/transport/FleetFlow.Core/obj/Debug/net9.0/FleetFlow.Core.AssemblyInfoInputs.cache
+/home/user/transport/FleetFlow.Core/obj/Debug/net9.0/FleetFlow.Core.AssemblyInfo.cs
+/home/user/transport/FleetFlow.Core/obj/Debug/net9.0/FleetFlow.Core.csproj.CoreCompileInputs.cache
+/home/user/transport/FleetFlow.Core/obj/Debug/net9.0/FleetFlow.Core.dll
+/home/user/transport/FleetFlow.Core/obj/Debug/net9.0/refint/FleetFlow.Core.dll
+/home/user/transport/FleetFlow.Core/obj/Debug/net9.0/FleetFlow.Core.pdb
+/home/user/transport/FleetFlow.Core/obj/Debug/net9.0/ref/FleetFlow.Core.dll
